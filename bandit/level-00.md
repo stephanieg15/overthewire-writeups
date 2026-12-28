@@ -14,7 +14,7 @@ missed is the port being 2220 and not the usual 22.
 ```bash
 ssh bandit0@bandit.labs.overthewire.org -p 2220
 ```
-password: bandit0
+### password: bandit0
 The first time I connected it asked me to confirm the host fingerprint.
 I typed yes and it let me in.
 
