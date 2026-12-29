@@ -12,7 +12,7 @@ answer.
 
 | Wargame | Status | Levels |
 |---------|--------|--------|
-| [Bandit](bandit/) | 🟡 In progress | 0–12 / 33 |
+| [Bandit](bandit/) | 🟡 In progress | 0–5 / 33 |
 | [Natas](natas/) | ⚪ Not started | — |
 | [Leviathan](leviathan/) | ⚪ Not started | — |
 
